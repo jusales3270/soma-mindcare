@@ -1,0 +1,99 @@
+/* =============================================
+   SOMA MINDCARE — DESIGN TOKENS
+   Vogue Aesthetic AI / Calm Tech
+   ============================================= */
+
+:root {
+  /* ── Background ── */
+  --bg-champagne: #F9F6F1;
+  --bg-champagne-dark: #F3EDE5;
+
+  /* ── Cards & Surfaces ── */
+  --card-white: #FFFFFF;
+  --card-border: rgba(0, 0, 0, 0.04);
+  --card-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+  --card-shadow-hover: 0 8px 32px rgba(0, 0, 0, 0.10);
+  --card-radius: 24px;
+  --card-radius-sm: 16px;
+  --card-radius-xs: 12px;
+
+  /* ── Accent Colors ── */
+  --accent-sage: #A3B18A;
+  --accent-sage-light: #C2D4A7;
+  --accent-sage-bg: rgba(163, 177, 138, 0.12);
+  --accent-bronze: #D4A373;
+  --accent-bronze-light: #E4C4A0;
+  --accent-bronze-bg: rgba(212, 163, 115, 0.12);
+  --accent-bronze-dark: #B8864E;
+
+  /* ── Alert Colors ── */
+  --alert-terracotta: #C1664A;
+  --alert-terracotta-light: #D98A72;
+  --alert-terracotta-bg: rgba(193, 102, 74, 0.10);
+
+  /* ── Text ── */
+  --text-dark: #2D2D2D;
+  --text-body: #4A4A4A;
+  --text-muted: #8A8A8A;
+  --text-light: #B0B0B0;
+  --text-white: #FFFFFF;
+
+  /* ── Mood Map Gradients ── */
+  --mood-warm: #E8D5C4;
+  --mood-calm: #B5C9A8;
+  --mood-stress: #D4878F;
+  --mood-sadness: #7BA7C2;
+  --mood-joy: #F0D98C;
+  --mood-peace: #A8C8B8;
+
+  /* ── Typography ── */
+  --font-logo: 'Playfair Display', Georgia, serif;
+  --font-heading: 'Quicksand', 'Outfit', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-data: 'Outfit', 'Inter', sans-serif;
+
+  /* ── Font Sizes ── */
+  --fs-xs: 0.75rem;    /* 12px */
+  --fs-sm: 0.8125rem;  /* 13px */
+  --fs-base: 0.9375rem;/* 15px */
+  --fs-md: 1.0625rem;  /* 17px */
+  --fs-lg: 1.25rem;    /* 20px */
+  --fs-xl: 1.5rem;     /* 24px */
+  --fs-2xl: 2rem;      /* 32px */
+  --fs-3xl: 2.5rem;    /* 40px */
+  --fs-hero: 4rem;     /* 64px */
+
+  /* ── Font Weights ── */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* ── Spacing ── */
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  /* ── Layout ── */
+  --header-height: 72px;
+  --max-width: 1280px;
+  --sidebar-width: 300px;
+
+  /* ── Transitions ── */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-spring: 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ── Z-index ── */
+  --z-base: 1;
+  --z-dropdown: 10;
+  --z-header: 100;
+  --z-modal: 1000;
+  --z-toast: 2000;
+}

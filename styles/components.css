@@ -1,0 +1,536 @@
+/* =============================================
+   SOMA MINDCARE — REUSABLE COMPONENTS
+   Cards, Buttons, Badges, Header, Nav
+   ============================================= */
+
+/* ── Header ── */
+.app-header {
+  height: var(--header-height);
+  background: var(--card-white);
+  border-bottom: 1px solid var(--card-border);
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.nav-link {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-medium);
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  position: relative;
+  padding: var(--space-xs) 0;
+  transition: color var(--transition-base);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--text-dark);
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--accent-sage);
+  border-radius: 1px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.notification-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition-base);
+  position: relative;
+  color: var(--text-muted);
+}
+
+.notification-btn:hover {
+  background: var(--bg-champagne);
+}
+
+.notification-dot {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 8px;
+  height: 8px;
+  background: var(--alert-terracotta);
+  border-radius: 50%;
+  border: 2px solid var(--card-white);
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--bg-champagne-dark);
+  cursor: pointer;
+  transition: border-color var(--transition-base);
+}
+
+.avatar:hover {
+  border-color: var(--accent-sage);
+}
+
+.avatar-lg {
+  width: 56px;
+  height: 56px;
+}
+
+.avatar-xl {
+  width: 80px;
+  height: 80px;
+}
+
+/* ── Cards ── */
+.card {
+  background: var(--card-white);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+  padding: var(--space-lg);
+  transition: box-shadow var(--transition-base), transform var(--transition-base);
+}
+
+.card:hover {
+  box-shadow: var(--card-shadow-hover);
+}
+
+.card-sm {
+  padding: var(--space-md);
+  border-radius: var(--card-radius-sm);
+}
+
+.card-flush {
+  padding: 0;
+  overflow: hidden;
+}
+
+/* ── Buttons ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding: 12px 32px;
+  border-radius: 999px;
+  font-family: var(--font-heading);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-sm);
+  letter-spacing: 0.02em;
+  transition: all var(--transition-base);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: var(--accent-bronze);
+  color: var(--text-white);
+}
+
+.btn-primary:hover {
+  background: var(--accent-bronze-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(212, 163, 115, 0.35);
+}
+
+.btn-sage {
+  background: var(--accent-sage);
+  color: var(--text-white);
+}
+
+.btn-sage:hover {
+  background: #8FA076;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(163, 177, 138, 0.35);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--text-dark);
+  border: 1.5px solid var(--card-border);
+}
+
+.btn-outline:hover {
+  border-color: var(--accent-sage);
+  color: var(--accent-sage);
+  background: var(--accent-sage-bg);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text-muted);
+  padding: 8px 16px;
+}
+
+.btn-ghost:hover {
+  color: var(--text-dark);
+  background: var(--bg-champagne);
+}
+
+.btn-sm {
+  padding: 8px 20px;
+  font-size: var(--fs-xs);
+}
+
+.btn-lg {
+  padding: 16px 40px;
+  font-size: var(--fs-base);
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.btn-icon {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+/* ── Badges ── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-family: var(--font-heading);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.02em;
+}
+
+.badge-sage {
+  background: var(--accent-sage-bg);
+  color: var(--accent-sage);
+}
+
+.badge-bronze {
+  background: var(--accent-bronze-bg);
+  color: var(--accent-bronze);
+}
+
+.badge-terracotta {
+  background: var(--alert-terracotta-bg);
+  color: var(--alert-terracotta);
+}
+
+.badge-improvement {
+  background: var(--accent-sage-bg);
+  color: var(--accent-sage);
+  font-weight: var(--fw-bold);
+}
+
+/* ── Icon Circle ── */
+.icon-circle {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.icon-circle-sage {
+  background: var(--accent-sage-bg);
+  color: var(--accent-sage);
+}
+
+.icon-circle-bronze {
+  background: var(--accent-bronze-bg);
+  color: var(--accent-bronze);
+}
+
+.icon-circle-terracotta {
+  background: var(--alert-terracotta-bg);
+  color: var(--alert-terracotta);
+}
+
+/* ── Dividers ── */
+.divider {
+  height: 1px;
+  background: var(--card-border);
+  margin: var(--space-md) 0;
+}
+
+/* ── Tooltips ── */
+.tooltip {
+  position: relative;
+}
+
+.tooltip::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 12px;
+  background: var(--text-dark);
+  color: var(--text-white);
+  font-size: var(--fs-xs);
+  border-radius: 8px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-fast);
+}
+
+.tooltip:hover::after {
+  opacity: 1;
+}
+
+/* ── Crisis Brief Banner ── */
+.crisis-brief {
+  background: var(--alert-terracotta);
+  border-radius: var(--card-radius-sm);
+  padding: var(--space-md) var(--space-lg);
+  color: var(--text-white);
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+.crisis-brief-icon {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.crisis-brief-title {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-sm);
+  margin-bottom: 2px;
+}
+
+.crisis-brief-text {
+  font-size: var(--fs-xs);
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+/* ── Dropdown ── */
+.dropdown {
+  position: relative;
+  display: inline-flex;
+}
+
+.dropdown-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: 6px 16px;
+  border-radius: var(--card-radius-xs);
+  border: 1px solid var(--card-border);
+  font-size: var(--fs-sm);
+  color: var(--text-body);
+  cursor: pointer;
+  transition: border-color var(--transition-base);
+  background: var(--card-white);
+}
+
+.dropdown-trigger:hover {
+  border-color: var(--accent-sage);
+}
+
+/* ── Patient Card (Clinic) ── */
+.patient-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  border-radius: var(--card-radius-sm);
+  background: var(--card-white);
+  border: 1px solid var(--card-border);
+  transition: all var(--transition-base);
+  cursor: pointer;
+}
+
+.patient-card:hover {
+  border-color: var(--accent-sage-light);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  transform: translateX(4px);
+}
+
+.patient-card-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.patient-card-name {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-base);
+  color: var(--text-dark);
+}
+
+.patient-card-quote {
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  font-style: italic;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.patient-card-actions {
+  display: flex;
+  gap: var(--space-2xs);
+}
+
+.patient-card-actions .btn-icon {
+  width: 32px;
+  height: 32px;
+  color: var(--text-light);
+  transition: color var(--transition-fast);
+}
+
+.patient-card-actions .btn-icon:hover {
+  color: var(--accent-sage);
+  background: var(--accent-sage-bg);
+}
+
+/* ── Intervention Item ── */
+.intervention-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-sm) 0;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  border-radius: var(--card-radius-xs);
+}
+
+.intervention-item:hover {
+  padding-left: var(--space-sm);
+  background: var(--accent-sage-bg);
+}
+
+.intervention-item-text {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-medium);
+  font-size: var(--fs-base);
+  color: var(--text-dark);
+}
+
+/* ── Specialty List ── */
+.specialty-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.specialty-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-xs);
+  font-size: var(--fs-sm);
+  color: var(--text-body);
+  line-height: 1.5;
+}
+
+.specialty-item::before {
+  content: '•';
+  color: var(--accent-sage);
+  font-weight: var(--fw-bold);
+  margin-top: 1px;
+}
+
+/* ── Insights Grid ── */
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+.insight-item {
+  text-align: center;
+  padding: var(--space-md);
+}
+
+.insight-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--space-sm);
+  font-size: 1.2rem;
+}
+
+.insight-title {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-sm);
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.insight-desc {
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text-light);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

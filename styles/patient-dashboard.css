@@ -1,0 +1,217 @@
+/* =============================================
+   SOMA MINDCARE — PATIENT DASHBOARD LAYOUT
+   ============================================= */
+
+.patient-dashboard {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--space-xl);
+  display: grid;
+  grid-template-columns: 320px 1fr 340px;
+  grid-template-rows: auto auto;
+  gap: var(--space-lg);
+  animation: fadeIn 0.6s ease forwards;
+}
+
+/* ── Left Column ── */
+.patient-left {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+/* Sara Card */
+.sara-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.sara-card-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: var(--card-radius) var(--card-radius) 0 0;
+}
+
+.sara-card-content {
+  padding: var(--space-lg);
+}
+
+.sara-card-title {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-xl);
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.sara-card-subtitle {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  margin-bottom: var(--space-md);
+}
+
+.sara-btn {
+  width: 100%;
+}
+
+/* Micro-interventions */
+.interventions-card {
+  padding: var(--space-lg);
+}
+
+.interventions-title {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-lg);
+  color: var(--text-dark);
+  margin-bottom: var(--space-md);
+}
+
+/* ── Center Column ── */
+.patient-center {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.diary-section-title {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-xl);
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.diary-section-subtitle {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  margin-bottom: var(--space-md);
+}
+
+/* ── Right Column ── */
+.patient-right {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+/* Mood Map Section */
+.mood-section .mood-map-container {
+  height: 160px;
+}
+
+/* Clarity Score */
+.clarity-score {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.clarity-number {
+  font-family: var(--font-data);
+  font-weight: var(--fw-bold);
+  font-size: 3.5rem;
+  color: var(--text-dark);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.clarity-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.clarity-label {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-sm);
+  color: var(--text-body);
+}
+
+/* Refinamento */
+.refinement-card {
+  padding: var(--space-lg);
+}
+
+.refinement-title {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-lg);
+  color: var(--text-dark);
+  margin-bottom: var(--space-xs);
+}
+
+.refinement-subtitle {
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  margin-bottom: var(--space-md);
+}
+
+.refinement-item {
+  font-size: var(--fs-sm);
+  color: var(--text-body);
+  line-height: 1.6;
+  margin-bottom: var(--space-xs);
+}
+
+.refinement-item strong {
+  color: var(--accent-bronze-dark);
+  font-weight: var(--fw-semibold);
+}
+
+.refinement-item em {
+  color: var(--accent-sage);
+  font-style: normal;
+  font-weight: var(--fw-medium);
+}
+
+/* Share Section */
+.share-card {
+  padding: var(--space-lg);
+}
+
+.share-title {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-lg);
+  color: var(--text-dark);
+  margin-bottom: var(--space-xs);
+}
+
+.share-text {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: var(--space-md);
+}
+
+/* ── Responsive ── */
+@media (max-width: 1100px) {
+  .patient-dashboard {
+    grid-template-columns: 1fr 1fr;
+  }
+  .patient-left {
+    grid-column: 1;
+  }
+  .patient-center {
+    grid-column: 2;
+  }
+  .patient-right {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .patient-dashboard {
+    grid-template-columns: 1fr;
+    padding: var(--space-md);
+  }
+  .patient-right {
+    grid-template-columns: 1fr;
+  }
+}
